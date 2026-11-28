@@ -1,0 +1,6 @@
+.obsidian/
+.smart-env/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env*
